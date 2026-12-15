@@ -1,6 +1,6 @@
 # Unit Economics Analysis
 
-**Date:** 2026-12-07  
+**Date:** 2026-12-15  
 **Founder, CEO & Operator:** Scott Hardie  
 **Status:** PRELIMINARY (No Real Data)
 
@@ -124,7 +124,7 @@
 
 ---
 
-**Last Updated:** 2026-12-07  
+**Last Updated:** 2026-12-15  
 **Next Review:** [Set monthly review]
 
 ---
